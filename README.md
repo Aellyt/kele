@@ -1,9 +1,10 @@
 ## 说明
-11.14由于配置错误，目前所有脚本都需要重新拉库后才能正常运行，首次下载后会出现异常，再次运行即可，如多次异常请提issues反馈环境情况
 
 一些脚本，环境变量chinaUnicomCookie，其余脚本具体看脚本内说明
 
-chinaUnicomCookie不会抓包的可以使用工具获取[点击下载](https://www.sendgb.com/PvojbGjwsUq)
+部分脚本会aff，建议勿用，目前云盘个人成长季携带
+
+chinaUnicomCookie不会抓包的可以使用工具获取[点击下载](https://yh.cloudpix.cn/s/EIu8DE)
 
 尽量在家宽环境跑，不建议使用云服务器，尤其是某企鹅厂的，被屏蔽很多。
 
