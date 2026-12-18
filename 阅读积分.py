@@ -1,5 +1,5 @@
 # name: 阅读积分
-# cron: 41 3 * * *
+# cron: 41 8 * * *
 import hashlib
 import re
 import logging
