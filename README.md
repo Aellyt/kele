@@ -2,7 +2,7 @@
 
 一些脚本，环境变量chinaUnicomCookie，其余脚本具体看脚本内说明
 
-部分脚本会aff，建议勿用，目前云盘个人成长季携带
+部分脚本会aff，建议勿用，目前云盘个人成长季，云盘声生不息携带
 
 chinaUnicomCookie不会抓包的可以使用工具获取[点击下载](https://yh.cloudpix.cn/s/EIu8DE)
 
