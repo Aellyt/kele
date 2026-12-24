@@ -1,4 +1,4 @@
-# name: ltssbx
+# name: 云盘声生不息
 # cron: 20 0 * * *
 import hashlib
 import re
